@@ -1,0 +1,11 @@
+theme = "tokyonight_moon"
+
+[editor]
+line-number = "relative"
+# completion-timeout = 1
+# auto-completion = true
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
